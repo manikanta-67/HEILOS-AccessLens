@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ES2022",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2022", "DOM"],
+    "strict": true,
+    "allowJs": true,
+    "checkJs": true,
+    "skipLibCheck": true,
+    "rootDir": "app/src",
+    "outDir": "app/public",
+    "noEmitOnError": true
+  },
+  "include": ["app/src/main.ts", "app/src/local-store.js"]
+}

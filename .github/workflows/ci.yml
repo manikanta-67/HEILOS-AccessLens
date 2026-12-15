@@ -1,0 +1,44 @@
+name: AccessLens CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  core-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.23'
+      - name: Install TypeScript development compiler
+        run: npm install --no-package-lock
+      - name: Build and type-check frontend
+        run: npm run build
+      - name: Run Python tests
+        run: python -m unittest discover -s analytics/python -p 'test_*.py' -v
+      - name: Run Go validator tests
+        run: go test ./adapters/go/cmd/accesslens-validate
+      - name: Compile C and C++ local utilities
+        run: |
+          mkdir -p build
+          cc -std=c11 -Wall -Wextra -Werror -O2 adapters/c/integrity.c -o build/accesslens-integrity
+          c++ -std=c++17 -Wall -Wextra -Werror -O2 adapters/cpp/image_inspector.cpp -o build/accesslens-image-inspect
+      - name: Check Ruby and shell syntax
+        run: |
+          ruby -c tools/ruby/report.rb
+          bash -n scripts/dev.sh scripts/test.sh scripts/package.sh

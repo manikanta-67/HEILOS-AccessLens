@@ -1,0 +1,16 @@
+{
+  "name": "heilos-accesslens",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Offline-first accessibility auditing and improvement planning platform",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "serve": "python3 -m http.server 8000 --directory app",
+    "test:python": "python3 -m unittest discover -s analytics/python -p 'test_*.py' -v",
+    "test:go": "go test ./adapters/go/cmd/accesslens-validate"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2"
+  }
+}

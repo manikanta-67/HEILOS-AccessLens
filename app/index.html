@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="AccessLens is an offline-first accessibility audit and improvement planning workspace.">
+  <title>AccessLens · HEILOS.TECH</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="public/styles.css">
+  <script type="module" src="public/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Primary navigation">
+      <div class="brand-lockup">
+        <div class="brand-mark" aria-hidden="true">A</div>
+        <div><div class="brand-name">AccessLens</div><div class="brand-byline">by HEILOS.TECH</div></div>
+      </div>
+      <div class="workspace-picker">
+        <label for="organisation-switcher">Workspace</label>
+        <select id="organisation-switcher" aria-label="Choose organisation"></select>
+      </div>
+      <nav class="nav-list" aria-label="Main menu">
+        <button class="nav-item is-active" data-page="dashboard"><span aria-hidden="true">◫</span> Overview</button>
+        <button class="nav-item" data-page="organisations"><span aria-hidden="true">▦</span> Organisations</button>
+        <button class="nav-item" data-page="buildings"><span aria-hidden="true">⌂</span> Buildings &amp; floors</button>
+        <button class="nav-item" data-page="audits"><span aria-hidden="true">◎</span> Audits &amp; issues</button>
+        <button class="nav-item" data-page="planning"><span aria-hidden="true">☷</span> Improvement plan</button>
+        <button class="nav-item" data-page="budget"><span aria-hidden="true">◈</span> Budget planner</button>
+        <button class="nav-item" data-page="analytics"><span aria-hidden="true">▥</span> Analytics</button>
+        <button class="nav-item" data-page="reports"><span aria-hidden="true">▤</span> Reports</button>
+        <button class="nav-item" data-page="data"><span aria-hidden="true">⬡</span> Data &amp; privacy</button>
+        <button class="nav-item" data-page="settings"><span aria-hidden="true">⚙</span> Settings</button>
+      </nav>
+      <div class="sidebar-footer">
+        <span class="offline-indicator"><span class="status-dot"></span> Local workspace</span>
+        <span class="version-label">AccessLens · 0.1.0</span>
+      </div>
+    </aside>
+
+    <main id="main-content" class="main-area" tabindex="-1">
+      <header class="topbar">
+        <div class="breadcrumb"><span>HEILOS.TECH</span><span class="crumb-divider">/</span><strong id="page-heading">Overview</strong></div>
+        <div class="topbar-actions">
+          <label class="search-wrap" for="global-search"><span aria-hidden="true">⌕</span><input id="global-search" type="search" placeholder="Search this workspace" autocomplete="off"></label>
+          <button id="theme-toggle" class="icon-button" type="button" aria-label="Switch colour theme" title="Switch colour theme">◐</button>
+          <button class="user-chip" type="button" data-page="about" aria-label="About AccessLens">AL</button>
+        </div>
+      </header>
+      <div id="app-notice" class="notice-region" role="status" aria-live="polite"></div>
+      <section id="page-content" class="page-content" aria-live="polite" aria-busy="true">
+        <div class="loading-state"><div class="loading-spinner" aria-hidden="true"></div><p>Opening your local workspace…</p></div>
+      </section>
+      <footer class="app-footer"><span>Making Accessibility Measurable. Making Improvements Actionable.</span><span>Assessment support · Not a compliance certification</span></footer>
+    </main>
+  </div>
+  <dialog id="confirm-dialog" class="dialog-card" aria-labelledby="confirm-title">
+    <form method="dialog" class="dialog-body"><h2 id="confirm-title">Please confirm</h2><p id="confirm-message">Are you sure?</p><div class="dialog-actions"><button class="button button-quiet" value="cancel">Cancel</button><button class="button button-danger" value="confirm">Continue</button></div></form>
+  </dialog>
+  <noscript><div class="noscript-message">AccessLens requires JavaScript to run. Enable JavaScript in this browser; no internet connection is required.</div></noscript>
+</body>
+</html>

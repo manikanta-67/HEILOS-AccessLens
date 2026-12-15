@@ -1,0 +1,14 @@
+node_modules/
+build/
+__pycache__/
+*.py[cod]
+*.class
+*.jar
+*.o
+*.out
+*.exe
+*.swp
+.DS_Store
+.vscode/
+.idea/
+*.log

@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "workspaceName": "AccessLens demonstration workspace",
+  "selectedOrganisationId": "demo-org-01",
+  "organisations": [
+    {
+      "id": "demo-org-01",
+      "name": "Riverside Community Learning Centre",
+      "sector": "Education",
+      "location": "Demonstration location",
+      "notes": "Fictional examples only."
+    }
+  ],
+  "buildings": [
+    {
+      "id": "demo-building-01",
+      "organisationId": "demo-org-01",
+      "name": "Main Learning Block",
+      "address": "Demo campus",
+      "type": "Educational institution",
+      "notes": ""
+    },
+    {
+      "id": "demo-building-02",
+      "organisationId": "demo-org-01",
+      "name": "Community Services Wing",
+      "address": "Demo campus",
+      "type": "Community facility",
+      "notes": ""
+    }
+  ],
+  "floors": [
+    {
+      "id": "demo-floor-01",
+      "buildingId": "demo-building-01",
+      "name": "Ground floor",
+      "level": "G",
+      "rooms": "Main entrance, reception, library",
+      "planDataUrl": "",
+      "markers": []
+    },
+    {
+      "id": "demo-floor-02",
+      "buildingId": "demo-building-02",
+      "name": "Ground floor",
+      "level": "G",
+      "rooms": "Service desk, meeting room",
+      "planDataUrl": "",
+      "markers": []
+    }
+  ],
+  "observations": [
+    {
+      "id": "demo-issue-01",
+      "organisationId": "demo-org-01",
+      "buildingId": "demo-building-01",
+      "floorId": "demo-floor-01",
+      "title": "Entrance step has no recorded step-free alternative",
+      "description": "A raised threshold is present at the primary entrance. The audit record does not yet include a measured height or verified alternative route.",
+      "category": "Entrance accessibility",
+      "location": "Main entrance",
+      "impact": 4,
+      "peopleAffected": 4,
+      "frequency": 4,
+      "urgency": 4,
+      "alternatives": 2,
+      "effort": 2,
+      "costBand": 3,
+      "estimatedCost": 85000,
+      "observedOn": "2026-11-20",
+      "suggestion": "Review a compliant step-free route with an access professional and people who use the entrance.",
+      "assumptionNotes": "Demo estimate only; validate with people using the facility.",
+      "status": "open"
+    },
+    {
+      "id": "demo-issue-02",
+      "organisationId": "demo-org-01",
+      "buildingId": "demo-building-01",
+      "floorId": "demo-floor-01",
+      "title": "Wayfinding signs lack tactile and high-contrast cues",
+      "description": "Some direction signs use small text and low contrast. Tactile or other non-visual wayfinding provisions have not been recorded.",
+      "category": "Signage & wayfinding",
+      "location": "Reception corridor",
+      "impact": 3,
+      "peopleAffected": 3,
+      "frequency": 5,
+      "urgency": 3,
+      "alternatives": 3,
+      "effort": 2,
+      "costBand": 2,
+      "estimatedCost": 24000,
+      "observedOn": "2026-11-20",
+      "suggestion": "Co-design a multi-format wayfinding approach and verify sign placement and legibility.",
+      "assumptionNotes": "Fictional example; dimensions and user feedback not collected.",
+      "status": "open"
+    },
+    {
+      "id": "demo-issue-03",
+      "organisationId": "demo-org-01",
+      "buildingId": "demo-building-02",
+      "floorId": "demo-floor-02",
+      "title": "Service counter approach needs review",
+      "description": "The current desk layout may limit approach and communication options for some visitors. Measurements and user feedback are not yet captured.",
+      "category": "Corridor accessibility",
+      "location": "Community service desk",
+      "impact": 3,
+      "peopleAffected": 2,
+      "frequency": 3,
+      "urgency": 2,
+      "alternatives": 3,
+      "effort": 3,
+      "costBand": 3,
+      "estimatedCost": 46000,
+      "observedOn": "2026-11-20",
+      "suggestion": "Review counter approach, clear space, communication options and seated service provision.",
+      "assumptionNotes": "Synthetic estimate only.",
+      "status": "in-progress"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "demo-task-01",
+      "organisationId": "demo-org-01",
+      "observationId": "demo-issue-01",
+      "title": "Commission an entrance access review",
+      "owner": "Facilities team",
+      "dueDate": "2027-01-30",
+      "estimatedCost": 15000,
+      "status": "in-progress",
+      "dependencies": "Site measurements and stakeholder consultation",
+      "completionNote": ""
+    },
+    {
+      "id": "demo-task-02",
+      "organisationId": "demo-org-01",
+      "observationId": "demo-issue-02",
+      "title": "Prepare accessible wayfinding proposal",
+      "owner": "Operations team",
+      "dueDate": "2027-02-15",
+      "estimatedCost": 12000,
+      "status": "not-started",
+      "dependencies": "User feedback session",
+      "completionNote": ""
+    }
+  ],
+  "weights": {
+    "impact": 25,
+    "peopleAffected": 20,
+    "frequency": 15,
+    "urgency": 20,
+    "alternativesGap": 10,
+    "effortEase": 5,
+    "affordability": 5
+  },
+  "budgetLimit": 500000,
+  "categories": [
+    "Entrance accessibility",
+    "Ramp accessibility",
+    "Door accessibility",
+    "Lift availability",
+    "Accessible toilet",
+    "Corridor accessibility",
+    "Signage & wayfinding",
+    "Tactile guidance",
+    "Seating & rest areas",
+    "Lighting & visibility",
+    "Emergency information",
+    "Digital information"
+  ],
+  "history": [
+    {
+      "id": "demo-log-1",
+      "date": "2026-12-14T00:00:00.000Z",
+      "action": "Demo workspace loaded",
+      "detail": "Synthetic examples are clearly labelled and can be deleted."
+    }
+  ],
+  "demoWorkspace": true
+}

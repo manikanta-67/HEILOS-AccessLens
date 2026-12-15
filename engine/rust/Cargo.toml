@@ -1,0 +1,12 @@
+[package]
+name = "accesslens-core"
+version = "0.1.0"
+edition = "2021"
+description = "Deterministic, explainable accessibility observation priority engine"
+license = "MIT"
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+# Intentionally dependency-free so the scoring library can be built without network access.

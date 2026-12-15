@@ -1,0 +1,10 @@
+{
+  "name": "AccessLens by HEILOS.TECH",
+  "short_name": "AccessLens",
+  "description": "Offline-first accessibility auditing and improvement planning.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f6f9",
+  "theme_color": "#101827",
+  "icons": []
+}
